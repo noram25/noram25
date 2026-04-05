@@ -1,16 +1,19 @@
-## Hi there 👋
+# 👋 Hi, I'm Nora
 
-<!--
-**noram25/noram25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical, safety‑first CLI tools for Linux.
 
-Here are some ideas to get you started:
+## 🔧 Featured Project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[activity](https://github.com/noram25/activity)** – A professional CLI for KDE Plasma Activities  
+- Full error handling (`set -euo pipefail`)  
+- `--dry-run` support for destructive actions  
+- CSV escaping, JSON export, man page, and complete documentation  
+
+## 🛠️ Current Focus
+
+- Deepening C++ and Python  
+- Building reliable Linux automation tools  
+
+## 📫 Find me
+
+[BlueSky](https://bsky.app/profile/noram25.bsky.social)
